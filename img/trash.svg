@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <style>
+      .cls-1, .cls-2 {
+        fill: #f0e4d3;
+      }
+
+      .cls-2, .cls-3, .cls-4 {
+        stroke: #f0e4d3;
+        stroke-width: 4px;
+      }
+
+      .cls-2, .cls-4 {
+        stroke-miterlimit: 10;
+      }
+
+      .cls-5, .cls-4 {
+        fill: #d95d39;
+      }
+
+      .cls-3 {
+        fill: none;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+    </style>
+  </defs>
+  <g id="Layer_5" data-name="Layer 5">
+    <g>
+      <rect class="cls-5" x="0" y="0" width="100" height="100" rx="32" ry="32"/>
+      <g>
+        <polyline class="cls-3" points="17.86 24.14 25.31 24.14 33.35 70.71 72.43 70.71"/>
+        <polyline class="cls-3" points="26.79 32.68 82.14 32.89 73.01 61.77 31.66 61.57"/>
+        <circle class="cls-1" cx="41.75" cy="79.74" r="4.02"/>
+        <circle class="cls-1" cx="63.39" cy="79.74" r="4.02"/>
+        <line class="cls-2" x1="38.91" y1="32.73" x2="43.27" y2="61.77"/>
+        <line class="cls-4" x1="53.3" y1="32.68" x2="53.3" y2="61.77"/>
+        <line class="cls-4" x1="69.73" y1="32.84" x2="61.2" y2="61.77"/>
+        <line class="cls-2" x1="29.33" y1="47.43" x2="77.76" y2="47.43"/>
+      </g>
+    </g>
+  </g>
+</svg>

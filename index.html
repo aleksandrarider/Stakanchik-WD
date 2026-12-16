@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Стаканчик — Кофейня рядом с домом</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;700&family=Nunito:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="header container">
+        <div class="header__brand">
+            <img src="img/logo.svg" alt="Логотип Стаканчик" class="logo">
+            <span class="brand-name">Стаканчик</span>
+        </div>
+        <nav class="nav">
+            <a href="menu.html" class="nav__link">Меню</a>
+            <a href="#" class="nav__link">Контакты</a>
+            <a href="#about" class="nav__link">О кофейне</a>
+        </nav>
+        <a href="checkout.html" class="cart-btn" aria-label="Перейти к оформлению заказа">
+            <span class="cart-btn__text">Корзина</span>
+            <img src="img/trash2.svg" alt="" class="cart-icon">
+        </a>
+    </header>
+
+    <main>
+        <section class="hero container">
+            <div class="hero__content">
+                <h1 class="hero__title">Стаканчик</h1>
+                <p class="hero__subtitle">Кофейня рядом с домом</p>
+                <a href="menu.html" class="btn">Меню</a>
+            </div>
+            <div class="hero__image-wrapper">
+                <img src="img/hero-coffee.jpg" alt="Интерьер кофейни" class="hero__image">
+            </div>
+        </section>
+
+        <section class="products container">
+            <h2 class="section-title">Закажи и забери по дороге!</h2>
+            <div class="products__grid">
+                <article class="card">
+                    <div class="card__image-wrapper">
+                        <img src="img/latte.jpg" alt="Латте" class="card__image">
+                    </div>
+                    <div class="card__info">
+                        <h3 class="card__title">Латте</h3>
+                        <span class="card__price">от 99 р.</span>
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="card__image-wrapper">
+                        <img src="img/glace.webp" alt="Глясе" class="card__image">
+                    </div>
+                    <div class="card__info">
+                        <h3 class="card__title">Глясе</h3>
+                        <span class="card__price">от 99 р.</span>
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="card__image-wrapper">
+                        <img src="img/bun.jpg" alt="Булочка с корицей" class="card__image">
+                    </div>
+                    <div class="card__info">
+                        <h3 class="card__title">Булочка<br>с корицей</h3>
+                        <span class="card__price">от 99 р.</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="about container" id="about">
+            <div class="about__content">
+                <h2 class="about__title">О кофейне</h2>
+                <p class="about__text">
+                    Кофе без очереди — это про нас. Мы знаем, как важно успеть утром. Поэтому сделали предзаказ: выбираете напиток, указываете время — и забираете его по пути. А ещё у нас уютно, тепло и всегда рады новым гостям.
+                </p>
+            </div>
+            <div class="about__image-wrapper">
+                <img src="img/about-interior.jpg" alt="Внутри кофейни" class="about__image">
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__inner">
+            <div class="footer__col">
+                <p class="footer__label">Контакты</p>
+                <a href="tel:+79876543211" class="footer__link">+7987 654 32 11</a>
+            </div>
+            <div class="footer__col">
+                <p class="footer__label">График работы</p>
+                <p class="footer__text">8:00–22:00</p>
+            </div>
+            <div class="footer__col">
+                <p class="footer__label">Адрес</p>
+                <p class="footer__text">ул. Садовников, д. 1</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Стаканчик — Оформление заказа</title>
+
+    <!-- Bootstrap 5.3 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Шрифты -->
+    <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;700&family=Nunito:wght@400;600&display=swap" rel="stylesheet">
+    <!-- Наши стили -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ================= HEADER ================= -->
+    <header class="header container">
+        <a href="index.html" class="header__brand" aria-label="На главную">
+            <img src="img/logo.svg" alt="Логотип Стаканчик" class="logo">
+            <span class="brand-name">Стаканчик</span>
+        </a>
+
+        <nav class="navbar navbar-expand-md nav p-0 flex-grow-1 justify-content-center">
+            <button class="navbar-toggler border-0" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#mainNav"
+                    aria-controls="mainNav" aria-expanded="false" aria-label="Переключить навигацию">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-center" id="mainNav">
+                <ul class="navbar-nav gap-md-4 text-center">
+                    <li class="nav-item"><a class="nav__link nav-link" href="menu.html">Меню</a></li>
+                    <li class="nav-item"><a class="nav__link nav-link" href="#">Контакты</a></li>
+                    <li class="nav-item"><a class="nav__link nav-link" href="index.html#about">О кофейне</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <a class="cart-btn"  aria-current="page">
+            <span class="cart-btn__text">Корзина</span>
+            <img src="img/trash2.svg" alt="" class="cart-icon">
+        </a>
+    </header>
+    <!-- ================= MAIN ================= -->
+    <main>
+        <section class="container py-4 py-md-5">
+            <h1 class="section-title mb-4">Оформление заказа</h1>
+
+            <form class="checkout-form mx-auto" novalidate>
+
+                <!-- ===== Блок 1: адрес и время ===== -->
+                <div class="row g-3 mb-4">
+
+                    <!-- Адрес кофейни -->
+                    <div class="col-12 col-md-6">
+                        <label class="form-label fw-bold" id="address-label">Адрес кофейни</label>
+
+                        <div class="custom-select" data-select="address">
+                            <button type="button"
+                                    class="custom-select__trigger"
+                                    aria-haspopup="listbox"
+                                    aria-expanded="false"
+                                    aria-labelledby="address-label">
+                                <span class="custom-select__value is-placeholder" data-placeholder="Выберите адрес">Выберите адрес</span>
+                                <svg class="custom-select__arrow" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                     xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                    <path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2"
+                                          stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </button>
+
+                            <ul class="custom-select__list" role="listbox" aria-labelledby="address-label">
+                                <li class="custom-select__option" role="option" data-value="sadovnikov">ул. Садовников, д. 1</li>
+                                <li class="custom-select__option" role="option" data-value="lenina">ул. Ленина, д. 15</li>
+                                <li class="custom-select__option" role="option" data-value="mira">пр. Мира, д. 8</li>
+                            </ul>
+
+                            <input type="hidden" name="address" id="address-input" >
+                        </div>
+                    </div>
+                   
+                    <!-- Время: часы + минуты -->
+                    <div class="col-12 col-md-6">
+                        <label class="form-label fw-bold" id="time-label">Время</label>
+
+                        <div class="time-picker" data-select="time">
+                            <div class="time-picker__row">
+
+                                <div class="custom-select time-picker__part" data-part="hours">
+                                    <button type="button"
+                                            class="custom-select__trigger"
+                                            aria-haspopup="listbox"
+                                            aria-expanded="false"
+                                            aria-labelledby="time-label">
+                                        <span class="custom-select__value is-placeholder" data-placeholder="ЧЧ">ЧЧ</span>
+                                        <svg class="custom-select__arrow" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                                             xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                            <path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2"
+                                                  stroke-linecap="round" stroke-linejoin="round"/>
+                                        </svg>
+                                    </button>
+                                    <ul class="custom-select__list" role="listbox" aria-label="Часы"></ul>
+                                </div>
+
+                                <span class="time-picker__sep" aria-hidden="true">:</span>
+
+                                <div class="custom-select time-picker__part" data-part="minutes">
+                                    <button type="button"
+                                            class="custom-select__trigger"
+                                            aria-haspopup="listbox"
+                                            aria-expanded="false"
+                                            aria-labelledby="time-label">
+                                        <span class="custom-select__value is-placeholder" data-placeholder="ММ">ММ</span>
+                                        <svg class="custom-select__arrow" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                                             xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                            <path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2"
+                                                  stroke-linecap="round" stroke-linejoin="round"/>
+                                        </svg>
+                                    </button>
+                                    <ul class="custom-select__list" role="listbox" aria-label="Минуты"></ul>
+                                </div>
+
+                            </div>
+                            <input type="hidden" name="time" id="time-input">
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- ===== Блок 2: оплата ===== -->
+                <fieldset class="mb-4">
+                    <legend class="text-center h5 mb-3">Оплата</legend>
+
+                    <div class="d-grid gap-3">
+                        <label class="payment-option">
+                            <span>Карта 1 (привязанная)</span>
+                            <input type="radio" name="payment" value="card1" class="form-check-input m-0">
+                        </label>
+
+                        <label class="payment-option">
+                            <span>Карта 2 (привязанная)</span>
+                            <input type="radio" name="payment" value="card2" class="form-check-input m-0">
+                        </label>
+
+                        <label class="payment-option">
+                            <span>СБП</span>
+                            <input type="radio" name="payment" value="sbp" class="form-check-input m-0">
+                        </label>
+
+                        <label class="payment-option">
+                            <span>Оплата при получении</span>
+                            <input type="radio" name="payment" value="cash" class="form-check-input m-0">
+                        </label>
+
+                        <button type="button" class="payment-option payment-option--btn">
+                            Добавить карту
+                        </button>
+                    </div>
+                </fieldset>
+
+                <!-- ===== Кнопка отправки ===== -->
+                <button type="submit" class="btn btn-lg w-100">Оформить заказ</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+        <div class="container footer__inner">
+            <div class="footer__col">
+                <p class="footer__label">Контакты</p>
+                <a href="tel:+79876543211" class="footer__link">+7987 654 32 11</a>
+            </div>
+            <div class="footer__col">
+                <p class="footer__label">График работы</p>
+                <p class="footer__text">8:00–22:00</p>
+            </div>
+            <div class="footer__col">
+                <p class="footer__label">Адрес</p>
+                <p class="footer__text">ул. Садовников, д. 1</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Кастомные селекты и тайм-пикер -->
+    <script src="js/checkout-select.js"></script>
+</body>
+</html>
