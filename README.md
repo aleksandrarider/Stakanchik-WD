@@ -3,8 +3,8 @@
 2026 год
 Сайт создан для студентов и работающей молодежи. Сайт предлагает удобный интерфейс и возможность предзаказа кофе и выпечки для того чтобы сэкономить время ожидания в очереди и была возможность забрать кофе по пути на учебу или работу.
 
-Опубликованный сайт: [Сайт](https://aleksandrarider.github.io/Stakanchik-WD/)
-Проект в Figma: [Фигма](https://www.figma.com/design/zwW0UvCMI0KFbjNFxHMokL/Rieder?node-id=58-288&p=f&t=cgAQ5ZJUQsSNq97t-0)
+Опубликованный сайт: [Сайт](https://aleksandrarider.github.io/Stakanchik-WD/)\
+Проект в Figma: [Фигма](https://www.figma.com/design/zwW0UvCMI0KFbjNFxHMokL/Rieder?node-id=58-288&p=f&t=cgAQ5ZJUQsSNq97t-0)\
 Страницы:
 | Страница | HTML-файл | Технология |
 | --- | --- | --- |
