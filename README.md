@@ -16,4 +16,4 @@ Javascript файл работает на странице Меню [Меню](m
 меняют показываемые карточки. На странице Оформление заказа [ОФормление заказа](checkout.html) он создает кастомизированные в стилистике сайта выпадающие списки. Javascript файл для страницы Меню: [menu-filter](js/menu-filter.js). Javascript файл для страницы Оформление заказа: [checkout-select](js/checkout-select.js).
 # Локальный запуск
 Откройте index.html, нужен интернет
-Отчет об ИИ [AI-REPORT](AI-REPORT)
+Отчет об ИИ [AI-REPORT](AI-REPORT.md)
