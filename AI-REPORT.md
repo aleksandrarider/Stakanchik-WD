@@ -11,7 +11,7 @@
 Файл: [menu-filter](js/menu-filter.js)\
 Запрос: сгенерируй код для выбора фильтров на странице меню так чтобы менялись отображаемые \
 карточки на странице в зависимости от выбранного фильтра.\
-Результат: код javascript.\
+Результат: [код javascript](js/menu-filter.js)\
 Файл: [checkout-select](js/checkout-select.js)\
 Запрос: сделай с помощью bootstrap дизайн выпадающих списков в стиле дизайна всего сайта\
-Результат: код javascript.\
+Результат: [код javascript](js/checkout-select.js)\
